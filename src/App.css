@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 32px;
+}
+
+h2 {
+  color: #1976d2;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+ul {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 20px 28px;
+  margin: 0 0 24px 0;
+  min-width: 320px;
+  list-style: none;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 17px;
+}
+li:last-child {
+  border-bottom: none;
+}
+
+label {
+  font-weight: 500;
+  color: #333;
+}
+
+input, select, button {
+  font-size: 15px;
+}
+
+button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 16px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #125ea2;
+}
+
+.pagination-btn {
+  background: #eee;
+  color: #1976d2;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-right: 4px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.pagination-btn.active {
+  background: #1976d2;
+  color: #fff;
+}
+
+.order-form {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 24px 28px;
+  margin: 32px auto 0 auto;
+  min-width: 320px;
+  max-width: 350px;
+}
+
+.order-form h3 {
+  color: #1976d2;
+  margin-bottom: 18px;
+}
+
+.order-form input {
+  width: 100%;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1.5px solid #ccc;
+  transition: border 0.2s;
+}
+.order-form input.error {
+  border: 2px solid #e53935;
+  background: #fff6f6;
+}
+.order-form label {
+  display: block;
+  margin-bottom: 4px;
+}
+.order-form .error-text {
+  color: #e53935;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
